@@ -1,5 +1,4 @@
-# Model Context Protocol (MCP) - Research Chatbot & Server
-
+# MCP: Build Rich-Context AI Apps With Anthropic
 ## Overview
 This project is a comprehensive implementation of the **Model Context Protocol (MCP)**, an open standard that facilitates interoperable connections between AI applications (Hosts) and external context providers (Servers). 
 
