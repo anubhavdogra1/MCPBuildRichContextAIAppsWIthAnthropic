@@ -90,11 +90,21 @@ You can run the research server independently as a remote server.
 
 ## Project Structure
 
-*   `mcp_chatbot.py`: The MCP host application using the `Anthropic` SDK and `mcp.client`.
-*   `research_server.py`: The custom MCP server built with `FastMCP`.
-*   `server_config.json`: Configuration defining how to launch the Research, Fetch, and Filesystem servers.
-*   `papers/`: Directory where the Research server caches `papers_info.json` files for different topics.
-*   `Dockerfile`: For deploying the Research server via SSE in a container.
+```text
+mcp_project/
+├── mcp_chatbot.py         # The MCP host application using Anthropic and mcp.client
+├── research_server.py     # The custom MCP server built with FastMCP
+├── server_config.json     # Multi-server configuration (Research, Fetch, Filesystem)
+├── pyproject.toml         # uv project configuration and dependencies
+├── uv.lock                # Locked dependency tree
+├── Dockerfile             # Container configuration for SSE deployment
+├── .env                   # Environment variables (e.g., ANTHROPIC_API_KEY)
+├── README.md              # Project documentation
+└── papers/                # Cached research data directories (created at runtime)
+    ├── ai_interpretability/
+    │   └── papers_info.json
+    └── llm_reasoning/
+        └── papers_info.json
 
 ## ✍️ Contact 
 
