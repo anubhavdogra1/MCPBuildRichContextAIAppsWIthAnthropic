@@ -6,8 +6,8 @@ In this project, we provide a fully functional **MCP Chatbot** (the client/host)
 
 ## 🎓 Certification
 This project was built following the completion of the Model Context Protocol coursework.
-View my certificate here: [MCP: Build Rich-Context AI Apps with Anthropic
-](https://www.deeplearning.ai/accomplishments/6010d0e2-bdc6-4884-95d9-c2948a72436a?accomplishmentId=6010d0e2-bdc6-4884-95d9-c2948a72436a&usp=sharing)
+
+[View Certiticate](https://www.deeplearning.ai/accomplishments/6010d0e2-bdc6-4884-95d9-c2948a72436a?accomplishmentId=6010d0e2-bdc6-4884-95d9-c2948a72436a&usp=sharing)
 
 ## Features
 
@@ -89,7 +89,7 @@ You can run the research server independently as a remote server.
 
 ## Project Structure
 
-```text
+```
 mcp_project/
 ├── mcp_chatbot.py         # The MCP host application using Anthropic and mcp.client
 ├── research_server.py     # The custom MCP server built with FastMCP
@@ -104,14 +104,12 @@ mcp_project/
     │   └── papers_info.json
     └── llm_reasoning/
         └── papers_info.json
-
+```
 ## ✍️ Contact 
 
 **Anubhav Dogra**
 
 anubhavdogra7@gmail.com
-
----
 
 ## 📄 License
 
