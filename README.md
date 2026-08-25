@@ -98,7 +98,8 @@ You can run the research server independently as a remote server.
 
 ## ✍️ Contact 
 
-**Anubhav Dogra** 
+**Anubhav Dogra**
+
 anubhavdogra7@gmail.com
 
 ---
